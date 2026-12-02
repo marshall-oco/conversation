@@ -141,3 +141,4 @@
 {"id":"g-20261128-201901","at":"2026-11-28T20:19:01Z","by":"mll","kind":"docs","summary":"turns: the author asks for research on where the flow loses time"}
 {"id":"g-20261129-233456","at":"2026-11-29T23:34:56Z","by":"ideal-agent-builder.d2219f","kind":"docs","summary":"turn: the author allows b4 and patatt for agents, never b4 send","touches":"turns:turn-2026-11-30-b4-patatt-for-agents-never-send"}
 {"id":"g-20261130-010721","at":"2026-11-30T01:07:21Z","by":"ideal-agent-builder.d2219f","kind":"docs","summary":"turn: the author approves dtschema and yamllint and asks to be told of such choices with reasons","touches":"turns:turn-2026-11-30-dtschema-yamllint-approved-tell-me-why"}
+{"id":"g-20261202-103059","at":"2026-12-02T10:30:59Z","by":"mll","kind":"docs","summary":"turn: the author asks why agents route around the model, and that gaps go up","touches":"turns:turn-2026-12-02-agents-raise-the-gap-not-warp-around"}
